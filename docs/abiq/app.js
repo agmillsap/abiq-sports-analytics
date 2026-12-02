@@ -1,7 +1,7 @@
 
 const FANTASY_METRICS = {standard_mae_reduction:44.8580,half_ppr_mae_reduction:45.4352,ppr_mae_reduction:45.7589};
 const PAYLOAD_LOGO_SLUGS = {ARI:"ari",CIN:"cin",CLE:"cle",DET:"det",JAX:"jax",LAC:"lac",NO:"no",PHI:"phi",TB:"tb",WAS:"wsh"};
-const _asset_data_uri = path => "https://raw.githubusercontent.com/agmillsap/abiq-sports-analytics/main/" + path;
+const _asset_data_uri = path => "./" + path;
 const _team_logo = team => "https://a.espncdn.com/i/teamlogos/nfl/500/" + (PAYLOAD_LOGO_SLUGS[team] || team.toLowerCase()) + ".png";
 const _display_probability = n => (Math.round((n*100+Number.EPSILON)*10)/10).toFixed(1)+"%";
 const _game = (left,lp,right,rp,time) => ({left:{team:left,logo:_team_logo(left),probability:_display_probability(lp)},right:{team:right,logo:_team_logo(right),probability:_display_probability(rp)},date:"SUN",time});

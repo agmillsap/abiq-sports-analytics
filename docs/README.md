@@ -9,7 +9,7 @@ This `docs/` folder contains a public product-management portfolio that can be h
 
 The original user-supplied portfolio HTML is preserved as 14 binary chunks under `parts/`. `index.html` reconstructs it in the browser and replaces the old Streamlit link with the local `./abiq/` destination. Clicking the ABIQ card opens a full-screen, responsive portfolio overlay (or visitors can choose to open the standalone ABIQ page). The other two interactive enterprise demonstrations remain unchanged.
 
-The ABIQ copy is served from `abiq/index.html`, `abiq/app.css`, and `abiq/app.js`. It is derived from the **public sanitized ABIQ Showcase** in this repository, not the private production ABIQ system. The NFL Week 1 sample and model-performance evidence are frozen; CFB fixtures and example probabilities are synthetic. It neither displays live odds nor makes live betting recommendations. Public brand image files are referenced from this repository's raw GitHub URLs, while team logos may be requested from ESPN's public CDN.
+The ABIQ copy is served from `abiq/index.html`, `abiq/app.css`, and `abiq/app.js`. It is derived from the **public sanitized ABIQ Showcase** in this repository, not the private production ABIQ system. The NFL Week 1 sample and model-performance evidence are frozen; CFB fixtures and example probabilities are synthetic. It neither displays live odds nor makes live betting recommendations. Public brand image files are served locally from `abiq/assets/`, while team logos may be requested from ESPN's public CDN.
 
 ## Publish with GitHub Pages
 
